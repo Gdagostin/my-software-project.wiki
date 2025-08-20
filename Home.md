@@ -21,10 +21,12 @@ Este projeto é um sistema web para controle financeiro pessoal, com funcionalid
 - **docs/**: Documentação técnica e de testes
 
 ## Documentação
-- [Casos de Teste Web](manual-tests/test-cases-web.md)
-- [Casos de Teste API](manual-tests/test-cases-api.md)
-- [Guia de Instalação](installation.md)
-- [Guia de Uso](usage.md)
+- [Casos de Teste Web](Casos-de-Teste-Web.md)
+- [Casos de Teste API](Casos-de-Teste-API.md)
+- [Casos de Teste de Performance](Casos-de-Teste-Performance.md)
+- [Relatório de Bugs](Relatório-de-Bugs.md)
+- [Relatório de Sessão de Testes Exploratórios](Relatório-de-Sessão-de-Testes-Exploratórios.md)
+- [Requisitos](Requisitos.md)
 
 ## Como Executar
 1. Instale as dependências nas pastas `api`, `web` e `tests/functional`.
