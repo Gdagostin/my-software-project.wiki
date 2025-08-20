@@ -21,12 +21,12 @@ Este projeto é um sistema web para controle financeiro pessoal, com funcionalid
 - **docs/**: Documentação técnica e de testes
 
 ## Documentação
-- [Casos de Teste Web](Casos-de-Teste-Web.md)
-- [Casos de Teste API](Casos-de-Teste-API.md)
-- [Casos de Teste de Performance](Casos-de-Teste-Performance.md)
-- [Relatório de Bugs](Relatório-de-Bugs.md)
+- [Casos de Teste Web](https://github.com/Gdagostin/my-software-project/wiki/Casos-de-Teste-Web)
+- [Casos de Teste API](https://github.com/Gdagostin/my-software-project/wiki/Casos-de-Teste-API)
+- [Casos de Teste de Performance](https://github.com/Gdagostin/my-software-project/wiki/Casos-de-Teste-Performance)
+- [Relatório de Bugs](https://github.com/Gdagostin/my-software-project/wiki/Relat%C3%B3rio-de-Bugs)
 - [Relatório de Sessão de Testes Exploratórios](Relatório-de-Sessão-de-Testes-Exploratórios.md)
-- [Requisitos](Requisitos.md)
+- [Requisitos](https://github.com/Gdagostin/my-software-project/wiki/Requisitos)
 
 ## Como Executar
 1. Instale as dependências nas pastas `api`, `web` e `tests/functional`.
