@@ -28,7 +28,7 @@
 | Data e Hora          | 15/08/2025 – 22:41            |
 | Resultado Esperado   | Permitir até 12 dígitos, e preencher primeiro os números inteiros e depois as casas decimais, sem gerar os zeros na frente     |
 | Resultado Atual      | Ao digitar até o último número no campo valor é preenchido com dois zeros na frente indevidamente |
-| Evidências           | ![2.png](2.png) |
+| Evidências           | C:\Projetos\projeto-portifolio\my-software-project\docs\manual-tests\bugs\1.gif![2.png](2.png) |
 | Prioridade           | Média                                            |
 | Severidade           | Normal                                            |
 | Informações Software | Versão 1.0.0, ambiente DEV, Node.js 18 - Web        |
