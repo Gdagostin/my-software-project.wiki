@@ -12,7 +12,6 @@ Este projeto é um sistema web para controle financeiro pessoal, com funcionalid
 - Totalizador de receitas, despesas e saldo
 - Validação de campos
 - Interface responsiva em tema escuro
-- Testes automatizados com Cypress, K6 e Playwright
 
 ## Estrutura do Projeto
 - **api/**: Backend Node.js/Express
